@@ -1,13 +1,15 @@
 <script setup>
-import Footer from '@/components/FooterComponent.vue';
-import NavBar from '@/components/NavBarComponent.vue';
+import { RouterView } from 'vue-router'
+import Footer from '@/components/FooterComponent.vue'
+import NavBar from '@/components/NavBarComponent.vue'
 </script>
+
 <template>
-  <v-app>
+  <div class="flex min-h-screen flex-col bg-white text-slate-900">
     <NavBar />
-    <v-main>
-      <router-view />
-    </v-main>
+    <main class="flex-1 bg-slate-50">
+      <RouterView />
+    </main>
     <Footer />
-  </v-app>
+  </div>
 </template>

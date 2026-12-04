@@ -1,3 +1,13 @@
-.router-link-active {
-  color: red;
+@import 'tailwindcss';
+
+@theme {
+  --color-brand-navy: #192048;
+  --color-brand-indigo: #6473c9;
+  --color-brand-gold: #f9a825;
+}
+
+@layer base {
+  body {
+    @apply bg-white text-slate-900 antialiased;
+  }
 }
